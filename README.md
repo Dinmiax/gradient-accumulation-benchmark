@@ -9,7 +9,7 @@ An empirical benchmark evaluating how different combinations of `per_device_trai
 * **Model:** `google-bert/bert-base-uncased`
 * **Dataset:** `stanfordnlp/imdb` (800 train / 200 validation samples, `max_length=256`)
 * **Training:** 2 epochs (200 optimizer steps), `lr=2e-5`, `fp16=True`
-* **Hardware:** 1× NVIDIA Tesla T4 (15 GB VRAM)
+* **Hardware:** 2× NVIDIA Tesla T4 (32 GB VRAM)
 
 ## Results
 
