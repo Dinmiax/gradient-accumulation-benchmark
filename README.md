@@ -13,11 +13,11 @@ An empirical benchmark evaluating how different combinations of `per_device_trai
 
 ## Results
 
-| Regime (`batch × accum`) | Effective Batch | Validation Loss | Training Time (s) | Peak VRAM (MB) | Speedup vs `1×8` |
+| Regime (`batch × accum`) | Effective Batch | Validation Loss | Training Time (s) | Peak VRAM (MB) | Speedup vs `1x8` |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **`1×8`** | 8 | 0.2724 | 74.5 | 2015.5 | 1.00× |
-| **`2×4`** | 8 | 0.2867 | 44.5 | 2114.4 | 1.67× |
-| **`4×2`** | 8 | 0.2711 | 35.6 | 2339.1 | 2.09× |
+| **`1x8`** | 8 | 0.2724 | 74.5 | 2015.5 | 1.00x |
+| **`2x4`** | 8 | 0.2867 | 44.5 | 2114.4 | 1.67x |
+| **`4x2`** | 8 | 0.2711 | 35.6 | 2339.1 | 2.09x |
 
 ![Learning Curves](learning_curves.png)
 
